@@ -1,0 +1,63 @@
+body{
+margin:0;
+font-family:'Oswald', sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:10px 70px;
+background:#efefef;
+}
+
+/* LOGO */
+.logo img{
+height:65px;
+}
+
+/* MENU */
+.nav-links{
+display:flex;
+list-style:none;
+gap:55px;
+margin:0;
+padding:0;
+}
+
+.nav-links li a{
+text-decoration:none;
+color:#111;
+font-size:24px;
+font-weight:500;
+letter-spacing:1px;
+}
+
+.nav-links li.active a{
+color:#f59e0b;
+}
+
+/* FREE CONSULTATION BUTTON */
+
+.consultation-btn{
+display:flex;
+align-items:center;
+border:5px solid #f59e0b;
+border-radius:30px;
+overflow:hidden;
+}
+
+.consultation-btn aaa{
+padding:12px 28px;
+background:white;
+font-size:18px;
+color:#f59e0b;
+}
+
+.arrow{
+background:#f59e0b;
+color:white;
+padding:12px 18px;
+font-size:22px;
+}

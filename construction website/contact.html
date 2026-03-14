@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     body{
+margin:0;
+font-family:'Oswald', sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:10px 70px;
+background:#efefef;
+}
+
+/* LOGO */
+.logo img{
+height:65px;
+}
+
+/* MENU */
+.menu{
+display:flex;
+list-style:none;
+gap:55px;
+margin:0;
+padding:0;
+}
+
+.menu li a{
+text-decoration:none;
+color:#111;
+font-size:24px;
+font-weight:500;
+letter-spacing:1px;
+}
+
+.menu li.active a{
+color:#f59e0b;
+}
+
+/* FREE CONSULTATION BUTTON */
+
+.consultation-btn{
+display:flex;
+align-items:center;
+border:5px solid #f59e0b;
+border-radius:30px;
+overflow:hidden;
+}
+
+.consultation-btn aaa{
+padding:12px 28px;
+background:white;
+font-size:18px;
+color:#f59e0b;
+}
+
+.arrow{
+background:#f59e0b;
+color:white;
+padding:12px 18px;
+font-size:22px;
+}
+body {
+      margin: 0;
+      font-family: 'Arial', sans-serif; /* same clean sans-serif look */
+      background: #f9f9f9;
+    }
+
+    .promo-section {
+      position: relative;
+      background: url('building.jpg') no-repeat center center/cover; /* replace with your image */
+      color: #fff;
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    .promo-section::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5); /* dark overlay for readability */
+    }
+
+    .promo-content {
+      position: relative;
+      max-width: 800px;
+      margin: 0 auto;
+      z-index: 1;
+    }
+
+    .promo-content h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    .promo-content p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      line-height: 1.6;
+      color: #f1f1f1;
+    }
+
+    .promo-content a {
+      display: inline-block;
+      padding: 12px 30px;
+      background: #0073e6; /* accent color */
+      color: #fff;
+      text-decoration: none;
+      font-size: 1rem;
+      border-radius: 5px;
+      transition: background 0.3s ease;
+    }
+
+    .promo-content a:hover {
+      background: #005bb5;
+    }
+
+.promo-section {
+      position: relative;
+      background: url(house\ rotate\ back.png) no-repeat center center/cover; /* replace with your image */
+      color: #fff;
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    .promo-section::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5); /* overlay for readability */
+    }
+
+    .promo-content {
+      position: relative;
+      max-width: 800px;
+      margin: 0 auto;
+      z-index: 1;
+    }
+
+    .promo-content h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      font-weight: bold;
+      color:orange; /* heading color */
+    }
+
+    .promo-content p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      line-height: 1.6;
+      color: #f1f1f1; /* softer white for paragraph */
+    }
+
+    .promo-content a {
+      display: inline-block;
+      padding: 12px 30px;
+      background: #0073e6; /* blue accent */
+      color: #fff;
+      text-decoration: none;
+      font-size: 1rem;
+      border-radius: 5px;
+      transition: background 0.3s ease;
+    }
+
+    .promo-content a:hover {
+      background: #005bb5; /* darker blue on hover */
+    }
+/*card*/
+.contact-section {
+      max-width: 50%; /* half page width */
+      margin: 50px auto;
+      text-align: center;
+    }
+
+    .contact-section h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .contact-section h2 span {
+      color: #f1c40f; /* yellow highlight */
+    }
+
+    .contact-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .contact-card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: left;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .contact-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: #0073e6;
+    }
+
+    .contact-card p {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.5;
+      margin: 5px 0;
+    }
+
+    @media (max-width: 768px) {
+      .contact-section {
+        max-width: 90%;
+      }
+      .contact-container {
+        grid-template-columns: 1fr;
+      }
+    }
+.contact-section {
+      max-width: 1100px;
+      margin: 50px auto;
+      display: flex;
+      gap: 40px;
+      padding: 20px;
+    }
+
+    /* Left side: Contact Info */
+    .contact-info {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .info-card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .info-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .info-card img {
+      width: 40px;
+      height: 40px;
+    }
+
+    .info-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.1rem;
+      color: #0073e6;
+    }
+
+    .info-card p {
+      margin: 3px 0;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    /* Right side: Contact Form */
+    .contact-form {
+      flex: 1;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 30px;
+    }
+
+    .contact-form h3 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      color: #0073e6;
+    }
+
+    .contact-form label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .contact-form input, 
+    .contact-form select, 
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 0.95rem;
+    }
+
+    .phone-field {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .phone-field img {
+      width: 24px;
+      height: 16px;
+    }
+
+    .contact-form button {
+      background: #0073e6;
+      color: #fff;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      background: #005bb5;
+    }
+
+    @media (max-width: 768px) {
+      .contact-section {
+        flex-direction: column;
+      }
+    }
+
+body{
+background:#f5f5f5;
+padding:50px;
+}
+
+.contact-container{
+display:flex;
+gap:60px;
+align-items:flex-start;
+}
+
+/* LEFT SIDE */
+
+.contact-left{
+width:50%;
+}
+
+.contact-left h1{
+font-size:40px;
+margin-bottom:40px;
+}
+
+.contact-left span{
+color:#f4a300;
+}
+
+.contact-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:25px;
+}
+
+.contact-card{
+display:flex;
+gap:20px;
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.icon{
+background:#f4a300;
+width:45px;
+height:45px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:8px;
+font-size:20px;
+color:white;
+}
+
+/* RIGHT FORM */
+
+.contact-form{
+width:50%;
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.contact-form h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.form-row{
+display:flex;
+gap:20px;
+margin-bottom:20px;
+}
+
+input, select{
+width:100%;
+padding:14px;
+border-radius:8px;
+border:1px solid #ddd;
+}
+
+textarea{
+width:100%;
+height:120px;
+padding:14px;
+border-radius:8px;
+border:1px solid #ddd;
+margin-bottom:20px;
+}
+.send-btn{
+display:flex;
+align-items:center;
+justify-content:space-between;
+background:#f4a300;
+border:none;
+border-radius:40px;
+padding:6px;
+width:250px;
+cursor:pointer;
+}
+
+/* inner light button */
+
+.send-btn span{
+background:white
+padding:12px 35px;
+border-radius:30px;
+font-size:18px;
+font-weight:500;
+color:#222;
+flex:1;
+text-align:center;
+}
+
+/* arrow */
+
+.arrow{
+color:white;
+font-size:26px;
+padding:0 18px;
+}
+
+/* hover */
+
+.send-btn:hover{
+transform:scale(1.03);
+transition:0.3s;
+}
+.map-section{
+padding:40px;
+background:#f5f5f5;
+}
+
+.map-container{
+position:relative;
+width:100%;
+height:420px;
+border-radius:25px;
+overflow:hidden;
+}
+
+.map-container iframe{
+width:100%;
+height:100%;
+border:none;
+}
+
+/* floating location card */
+
+.map-card{
+position:absolute;
+top:30px;
+left:30px;
+background:white;
+padding:20px 25px;
+border-radius:18px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+width:320px;
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+.location-text h3{
+margin:0;
+font-size:22px;
+}
+
+.location-text p{
+margin:5px 0 0;
+color:#555;
+}
+
+.direction-icon{
+background:#f4a300;
+color:white;
+width:35px;
+height:35px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:8px;
+font-size:18px;
+}
+/* SECTION */
+
+.cta-section{
+
+background-image:url("house\ rotate\ back.png");
+background-size:cover;
+background-position:center;
+position:relative;
+padding:120px 20px;
+text-align:center;
+color:white;
+}
+
+/* DARK OVERLAY */
+
+.cta-overlay{
+background:rgba(10,20,40,0.75);
+padding:100px 20px;
+}
+
+/* HEADING */
+
+.cta-section h2{
+color:#f5b400;
+font-size:42px;
+margin-bottom:20px;
+}
+
+/* TEXT */
+
+.cta-section p{
+font-size:18px;
+max-width:700px;
+margin:auto;
+margin-bottom:35px;
+line-height:1.6;
+}
+
+/* BUTTON */
+
+.cta-btn{
+display:inline-flex;
+align-items:center;
+border:3px solid #f5a100;
+border-radius:40px;
+overflow:hidden;
+text-decoration:none;
+margin-bottom:40px;
+}
+
+.btn-text{
+background:white;
+padding:14px 35px;
+color:#222;
+font-size:18px;
+}
+
+.btn-arrow{
+background:#f5a100;
+color:white;
+padding:14px 20px;
+font-size:20px;
+}
+
+/* FEATURES */
+
+.cta-features{
+display:flex;
+justify-content:center;
+gap:40px;
+font-size:16px;
+}
+
+.cta-features span{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.cta-features span::before{
+content:"";
+width:8px;
+height:8px;
+background:#f5a100;
+border-radius:50%;
+display:inline-block;
+}
+/*footer*/
+
+/* FOOTER */
+
+.footer{
+background:#081a36;
+color:white;
+padding:70px 120px;
+}
+
+/* GRID */
+
+.footer-container{
+display:grid;
+grid-template-columns:2fr 1fr 1.5fr 1.5fr;
+gap:60px;
+}
+
+/* LOGO */
+
+.footer-logo img{
+width:220px;
+margin-bottom:20px;
+}
+
+.footer-logo p{
+color:#cbd5e1;
+line-height:1.7;
+}
+
+/* HEADINGS */
+
+.footer h3{
+margin-bottom:20px;
+font-size:22px;
+}
+
+/* LIST */
+
+.footer ul{
+list-style:none;
+padding:0;
+}
+
+.footer ul li{
+margin-bottom:12px;
+color:#cbd5e1;
+}
+
+/* LINKS */
+
+.footer a{
+text-decoration:none;
+color:#cbd5e1;
+transition:0.3s;
+}
+
+.footer a:hover{
+color:#f5a623;
+}
+
+/* CONTACT */
+
+.footer-contact p{
+margin-bottom:12px;
+color:#cbd5e1;
+}
+
+  
+
+    </style>
+</head>
+<body>
+ <nav class="navbar">
+
+<div class="logo">
+<img src="logo.png">
+</div>
+
+<ul class="menu">
+<li class="active"><a href="#">Home</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Projects</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+<div class="consultation-btn">
+<span class ="aaa">Free Consultation</span>
+<div class="arrow">›</div>
+</div>
+
+</nav>
+<section class="promo-section">
+    <div class="promo-content">
+      <h2>Let's Build Something Great Together</h2>
+      <p>Have a project in mind? Get in touch with BluePeak Infra &amp; Constructions today. Our experts are ready to guide you from planning to completion.</p>
+          </div>
+  </section>
+<section class="contact-container">
+
+<!-- LEFT SIDE -->
+<div class="contact-left">
+
+<h1>We're here to <span>help,</span><br> anytime</h1>
+
+<div class="contact-grid">
+
+<div class="contact-card">
+<div class="icon">📍</div>
+<div>
+<h3>Office Address</h3>
+<p>BluePeak Infra & Constructions</p>
+<p>Chennai, Tamil Nadu, India</p>
+</div>
+</div>
+
+<div class="contact-card">
+<div class="icon">📞</div>
+<div>
+<h3>Phone Number</h3>
+<p>+1 (555) 123-4567</p>
+<p>+1 (555) 987-6543</p>
+</div>
+</div>
+
+<div class="contact-card">
+<div class="icon">✉️</div>
+<div>
+<h3>Email Address</h3>
+<p>info@bluepeak.com</p>
+<p>support@bluepeak.com</p>
+</div>
+</div>
+
+<div class="contact-card">
+<div class="icon">⏰</div>
+<div>
+<h3>Business Hours</h3>
+<p>Monday - Friday: 8:00 AM - 6:00 PM</p>
+<p>Saturday: 9:00 AM - 4:00 PM</p>
+<p>Sunday: Closed</p>
+</div>
+</div>
+
+</div>
+</div>
+
+
+<!-- RIGHT SIDE FORM -->
+
+<div class="contact-form">
+
+<h2>Send Us a Message</h2>
+
+<form>
+
+<div class="form-row">
+<input type="text" placeholder="Name">
+<input type="email" placeholder="Email Address">
+</div>
+
+<div class="form-row">
+<input type="text" placeholder="Phone Number">
+<select>
+<option>Residential</option>
+<option>Commercial</option>
+</select>
+</div>
+
+<div class="form-row">
+<select>
+<option>Chennai</option>
+<option>Bangalore</option>
+<option>Hyderabad</option>
+</select>
+</div>
+
+<textarea placeholder="Message"></textarea>
+
+<button class="send-btn">
+    <span>Send Message</span>
+    <div class="arrow">></div>
+</button>
+
+</form>
+
+</div>
+
+</section>
+<section class="map-section">
+
+<div class="map-container">
+
+<iframe
+src="https://maps.google.com/maps?q=chennai&t=&z=10&ie=UTF8&iwloc=&output=embed"
+frameborder="0">
+</iframe>
+
+<div class="map-card">
+
+<div class="location-text">
+<h3>India</h3>
+<p>Chennai, Tamil Nadu</p>
+</div>
+
+<div class="direction-icon">
+➤
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section class="cta-section">
+
+<div class="cta-overlay">
+
+<h2>Ready to Build with Confidence?</h2>
+
+<p>
+Partner with BluePeak Infra & Constructions and experience structured planning,
+quality execution, and timely delivery.
+</p>
+
+<a href="contact.html" class="cta-btn">
+<span class="btn-text">Book Free Consultation Today</span>
+<span class="btn-arrow">›</span>
+</a>
+
+<div class="cta-features">
+
+<span>● ISO Certified</span>
+<span>● Quality Assured</span>
+<span>● Trusted Partner</span>
+
+</div>
+
+</div>
+
+</section>
+<footer class="footer">
+
+<div class="footer-container">
+
+<!-- COLUMN 1 -->
+
+<div class="footer-logo">
+
+<img src="logo.png" alt="BluePeak Logo">
+
+<p>
+Premium construction materials with guaranteed quality,
+price protection, and 24/7 support for your projects.
+</p>
+
+</div>
+
+
+<!-- COLUMN 2 -->
+
+<div class="footer-links">
+
+<h3>Quick Links</h3>
+
+<ul>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Projects</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</div>
+
+
+<!-- COLUMN 3 -->
+
+<div class="footer-services">
+
+<h3>Our Services</h3>
+
+<ul>
+
+<li>Residential Construction</li>
+<li>Commercial Construction</li>
+<li>Maintenance Services</li>
+<li>Interior Planning & Designing</li>
+<li>Renovation & Remodeling</li>
+<li>Architectural Plans & Approvals</li>
+
+</ul>
+
+</div>
+
+
+<!-- COLUMN 4 -->
+
+<div class="footer-contact">
+
+<h3>Contact Us</h3>
+
+<p>📍 123 Construction Ave, Building District,<br>City 12345</p>
+
+<p>📞 +91-1234567890</p>
+
+<p>✉ info@supportconstruction.com</p>
+
+</div>
+
+</div>
+
+</footer>
+
+</body>
+</html>

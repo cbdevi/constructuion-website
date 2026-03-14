@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>service</title>
+     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500&display=swap" rel="stylesheet">
+       <link rel="stylesheet" href="style1.css">
+       <style>
+        body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 40px;
+    }
+
+/* HERO IMAGE */
+
+.hero-section{
+position:relative;
+height:420px;
+background:url("house\ rotate\ back.png") center/cover no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+/* DARK OVERLAY */
+
+.overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+}
+/*cards*/
+/* HERO IMAGE */
+
+.hero{
+position:relative;
+height:420px;
+background:url("house\ rotate\ back.png") center/cover no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+/* HERO TEXT */
+
+.hero-text{
+max-width:800px;
+padding:20px;
+}
+
+.hero-text h1{
+color:#f4b400;
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero-text p{
+font-size:18px;
+}
+
+/* CARDS POSITION */
+
+.stats-cards{
+position:absolute;
+bottom:-90px;
+display:flex;
+gap:40px;
+}
+
+/* CARD STYLE */
+
+.card{
+background:#eaeaea;
+width:100px;
+padding:15px;
+text-align:center;
+border-radius:20px;
+box-shadow:0 8px 18px rgba(0,0,0,0.2);
+border-bottom:6px solid #f4a300;
+}
+
+.card h2{
+color:#f4a300;
+font-size:42px;
+margin:0;
+}
+
+.card p{
+margin-top:10px;
+font-size:18px;
+color:#333;
+}
+/*discussion*/
+.our-story {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      max-width: 1200px;
+      margin: 50px auto;
+      padding: 20px;
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+
+    .story-text {
+      flex: 1;
+      padding-right: 30px;
+    }
+
+    .story-text h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #003366;
+    }
+
+    .story-text p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .story-images {
+      flex: 1;
+      display: flex;
+      flex-direction: row; /* side by side */
+      gap: 20px;
+    }
+
+    .story-images img {
+      width: 50%; /* each image takes half the width */
+      border-radius: 6px;
+      object-fit: cover;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    .cards {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      max-width: 1000px;
+      margin: 50px auto;
+      gap: 20px;
+    }
+    .card {
+      flex: 1;
+      padding: 40px;
+      border-radius: 8px;
+      color: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    .mission {
+      background-color: #0d3b66; /* Dark Blue */
+    }
+    .vision {
+      background-color: #f57c00; /* Orange */
+    }
+    .icon img {
+      width: 60px;   /* Adjust size as needed */
+      margin-bottom: 15px;
+    }
+    h2 {
+      margin: 0 0 20px;
+      font-size: 26px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    p {
+      line-height: 1.6;
+      font-size: 16px;
+      text-align: left;
+      color: white;
+    }
+/*our core values*/
+.values-section {
+      text-align: center;
+    }
+
+    .values-section h2 {
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: #333;
+    }
+
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .value-card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 250px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.2s ease;
+    }
+
+    .value-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .value-card img {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 15px;
+    }
+
+    .value-card h3 {
+      margin: 10px 0;
+      font-size: 1.2rem;
+      color: #222;
+    }
+
+    .value-card p {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.4;
+    }
+
+    @media (max-width: 768px) {
+      .card-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+/*Our team*/
+.team-section {
+      text-align: center;
+    }
+
+    .team-section h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .team-section p {
+      font-size: 1rem;
+      color: #666;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    .team-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .team-member {
+      width: 220px;
+      text-align: center;
+    }
+
+    .team-member img {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #ddd;
+      margin-bottom: 15px;
+      transition: transform 0.3s ease;
+    }
+
+    .team-member img:hover {
+      transform: scale(1.05);
+    }
+
+    .team-member h3 {
+      font-size: 1.2rem;
+      margin: 5px 0;
+      color: #222;
+    }
+
+    .team-member p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    @media (max-width: 768px) {
+      .team-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+/*footer*/
+/* SECTION */
+
+.cta-section{
+
+background-image:url("house\ rotate\ back.png");
+background-size:cover;
+background-position:center;
+position:relative;
+padding:120px 20px;
+text-align:center;
+color:white;
+}
+
+/* DARK OVERLAY */
+
+.cta-overlay{
+background:rgba(10,20,40,0.75);
+padding:100px 20px;
+}
+
+/* HEADING */
+
+.cta-section h2{
+color:#f5b400;
+font-size:42px;
+margin-bottom:20px;
+}
+
+/* TEXT */
+
+.cta-section p{
+font-size:18px;
+max-width:700px;
+margin:auto;
+margin-bottom:35px;
+line-height:1.6;
+}
+
+/* BUTTON */
+
+.cta-btn{
+display:inline-flex;
+align-items:center;
+border:3px solid #f5a100;
+border-radius:40px;
+overflow:hidden;
+text-decoration:none;
+margin-bottom:40px;
+}
+
+.btn-text{
+background:white;
+padding:14px 35px;
+color:#222;
+font-size:18px;
+}
+
+.btn-arrow{
+background:#f5a100;
+color:white;
+padding:14px 20px;
+font-size:20px;
+}
+
+/* FEATURES */
+
+.cta-features{
+display:flex;
+justify-content:center;
+gap:40px;
+font-size:16px;
+}
+
+.cta-features span{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.cta-features span::before{
+content:"";
+width:8px;
+height:8px;
+background:#f5a100;
+border-radius:50%;
+display:inline-block;
+}
+/*footer*/
+
+/* FOOTER */
+
+.footer{
+background:#081a36;
+color:white;
+padding:70px 120px;
+}
+
+/* GRID */
+
+.footer-container{
+display:grid;
+grid-template-columns:2fr 1fr 1.5fr 1.5fr;
+gap:60px;
+}
+
+/* LOGO */
+
+.footer-logo img{
+width:220px;
+margin-bottom:20px;
+}
+
+.footer-logo p{
+color:#cbd5e1;
+line-height:1.7;
+}
+
+/* HEADINGS */
+
+.footer h3{
+margin-bottom:20px;
+font-size:22px;
+}
+
+/* LIST */
+
+.footer ul{
+list-style:none;
+padding:0;
+}
+
+.footer ul li{
+margin-bottom:12px;
+color:#cbd5e1;
+}
+
+/* LINKS */
+
+.footer a{
+text-decoration:none;
+color:#cbd5e1;
+transition:0.3s;
+}
+
+.footer a:hover{
+color:#f5a623;
+}
+
+/* CONTACT */
+
+.footer-contact p{
+margin-bottom:12px;
+color:#cbd5e1;
+}
+
+  
+       </style>
+
+</head>
+<body>
+    <nav class="navbar">
+
+<div class="logo">
+<img src="logo.png">
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="services.html">Services</a></li>
+
+<li><a href="projects.html">Projects</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+<div class="consultation-btn">
+<span class ="aaa">Free Consultation</span>
+<div class="arrow">›</div>
+</div>
+</nav>
+<section class="hero">
+
+<div class="hero-text">
+<h1>Building Landmarks. Delivering Excellence.</h1>
+<p>
+At BluePeak Infra & Constructions, every project reflects our commitment to quality,
+transparency, and timely delivery.
+</p>
+</div>
+
+<!-- CARDS -->
+<div class="stats-cards">
+
+<div class="card">
+<h2>500+</h2>
+<p>Happy Clients</p>
+</div>
+
+<div class="card">
+<h2>1,200+</h2>
+<p>Projects Completed</p>
+</div>
+
+<div class="card">
+<h2>98.5%</h2>
+<p>Satisfaction Rate</p>
+</div>
+
+<div class="card">
+<h2>24/7</h2>
+<p>Support Available</p>
+</div>
+
+</div>
+
+</section>
+<section class="our-story">
+    <div class="story-text">
+      <h2>Our Story</h2>
+      <p>
+        BluePeak Infra & Constructions was founded with a clear mission — to bring transparency, quality, and reliability into the construction industry. What began as a small team of dedicated engineers and designers has grown into a trusted partner for residential and commercial projects, delivering structured planning, transparent pricing, and strict quality control at every stage. Over the years, we have successfully completed hundreds of projects, introduced advanced 3D design and VR walkthrough experiences, and built long-lasting relationships based on trust and performance. At BluePeak, we don’t just construct buildings — we create strong foundations for dreams, businesses, and future generations.
+      </p>
+    </div>
+    <div class="story-images">
+      <img src="construction.webp" alt="Construction team at site">
+      <img src="discussion.webp" alt="Office team discussion">
+    </div>
+  </section>
+  <div class="cards">
+    <div class="card mission">
+      <div class="icon">
+        <img src="Mission-PNG-Clipart-Background.png" alt="Mission Icon">
+      </div>
+      <h2>Mission</h2>
+      <p>
+        To deliver high-quality residential and commercial construction services 
+        with transparency, precision, and timely execution. We are committed to 
+        maintaining strict quality standards, fair pricing, and structured project 
+        management to ensure complete customer satisfaction at every stage.
+      </p>
+    </div>
+    <div class="card vision">
+      <div class="icon">
+        <img src="ec470275507757cef73993b78b1027c4.jpg" alt="Vision Icon">
+      </div>
+      <h2>Vision</h2>
+      <p>
+        To become a trusted and leading construction brand known for innovation, 
+        reliability, and excellence in engineering — building spaces that stand 
+        strong, inspire confidence, and create lasting value for generations.
+      </p>
+    </div>
+  </div>
+<section class="values-section">
+    <h2>Our Core Values</h2>
+    <div class="card-container">
+      <div class="value-card">
+        <img src="integrity.png" alt="Integrity Icon">
+        <h3>Integrity</h3>
+        <p>We maintain complete transparency in pricing, communication, and project execution to build lasting trust.</p>
+      </div>
+      <div class="value-card">
+        <img src="premium-certified-quality-stamp_78370-1800.avif" alt="Quality Icon">
+        <h3>Quality</h3>
+        <p>Strict quality checks and premium materials ensure every structure is strong, safe, and durable.</p>
+      </div>
+      <div class="value-card">
+        <img src="commitment.png" alt="Commitment Icon">
+        <h3>Commitment</h3>
+        <p>We are dedicated to delivering projects on time while maintaining the highest construction standards.</p>
+      </div>
+      <div class="value-card">
+        <img src="customer focus.png" alt="Customer Focus Icon">
+        <h3>Customer Focus</h3>
+        <p>We design and build every project around our client’s vision, needs, and long-term satisfaction.</p>
+      </div>
+    </div>
+  </section>
+ <section class="team-section">
+    <h2>Meet Our Team</h2>
+    <p>Experienced professionals dedicated to your success</p>
+    <div class="team-container">
+      <div class="team-member">
+        <img src="karthik.png" alt="Robert Anderson">
+        <h3>Robert Anderson</h3>
+        <p>Chief Executive Officer</p>
+      </div>
+      <div class="team-member">
+        <img src="bang.png" alt="Jennifer Martinez">
+        <h3>Jennifer Martinez</h3>
+        <p>Head of Design</p>
+      </div>
+      <div class="team-member">
+        <img src="p3.png" alt="Michael Thompson">
+        <h3>Michael Thompson</h3>
+        <p>Project Manager</p>
+      </div>
+      <div class="team-member">
+        <img src="pr4.png" alt="Sarah Williams">
+        <h3>Sarah Williams</h3>
+        <p>Head of Design</p>
+      </div>
+    </div>
+  </section>
+<section class="cta-section">
+
+<div class="cta-overlay">
+
+<h2>Ready to Build with Confidence?</h2>
+
+<p>
+Partner with BluePeak Infra & Constructions and experience structured planning,
+quality execution, and timely delivery.
+</p>
+
+<a href="contact.html" class="cta-btn">
+<span class="btn-text">Book Free Consultation Today</span>
+<span class="btn-arrow">›</span>
+</a>
+
+<div class="cta-features">
+
+<span>● ISO Certified</span>
+<span>● Quality Assured</span>
+<span>● Trusted Partner</span>
+
+</div>
+
+</div>
+
+</section>
+<footer class="footer">
+
+<div class="footer-container">
+
+<!-- COLUMN 1 -->
+
+<div class="footer-logo">
+
+<img src="logo.png" alt="BluePeak Logo">
+
+<p>
+Premium construction materials with guaranteed quality,
+price protection, and 24/7 support for your projects.
+</p>
+
+</div>
+
+
+<!-- COLUMN 2 -->
+
+<div class="footer-links">
+
+<h3>Quick Links</h3>
+
+<ul>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Projects</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</div>
+
+
+<!-- COLUMN 3 -->
+
+<div class="footer-services">
+
+<h3>Our Services</h3>
+
+<ul>
+
+<li>Residential Construction</li>
+<li>Commercial Construction</li>
+<li>Maintenance Services</li>
+<li>Interior Planning & Designing</li>
+<li>Renovation & Remodeling</li>
+<li>Architectural Plans & Approvals</li>
+
+</ul>
+
+</div>
+
+
+<!-- COLUMN 4 -->
+
+<div class="footer-contact">
+
+<h3>Contact Us</h3>
+
+<p>📍 123 Construction Ave, Building District,<br>City 12345</p>
+
+<p>📞 +91-1234567890</p>
+
+<p>✉ info@supportconstruction.com</p>
+
+</div>
+
+</div>
+
+</footer>
+
+</body>
+</html>
+
+
+
